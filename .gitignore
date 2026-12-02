@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+test-results/
+reports/*
+!reports/.gitkeep
+playwright/.cache/
+.env
+*.log
+blob-report/
+testdata/.generated/

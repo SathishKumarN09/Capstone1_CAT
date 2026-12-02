@@ -1,0 +1,24 @@
+{
+  "name": "automationexercise-playwright-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scalable Playwright TypeScript capstone for Automation Exercise",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:visual:update": "playwright test tests/advanced.spec.ts --grep \"visual baseline\" --update-snapshots",
+    "report": "playwright show-report reports/html",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^22.13.10",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.8.2"
+  }
+}
